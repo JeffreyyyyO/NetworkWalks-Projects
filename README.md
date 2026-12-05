@@ -19,12 +19,17 @@ The NetworkWalks Cybersecurity program was a 6-week long practical curriculum ma
 ## Projects
 
 Completed projects from the 6-week program.
-| Project | Description |
-| :--- | :--- |
-| [**Virtual Lab Setup**](../01-Virtual-Lab-Setup/) | Isolated virtual lab setup with VirtualBox hypervisor and Kali Linux VM for cybersecurity practice. |
-| [**Footprinting & Scanning**](../02-Footprinting-and-Scanning/) | A report on Footprinting & Scanning tasks, exploring a variety of tools for target reconnaissance. |
-| [**Password Cracking**](../03-Password-Cracking/) | A report on PDF password cracking, using different penetration tools.|
-| [**Black-Box Penetration Testing**](../04-Black-Box-Penetration-Testing/) | A report on multi-step Black-Box Penetration Testing conducted on Mediroza General Hospital.|
+| Week | Project | Description |
+| :---: | :--- | :--- |
+| 1 | [**Virtual Lab Setup**](../01-Virtual-Lab-Setup/) | Isolated virtual lab setup with VirtualBox hypervisor and Kali Linux VM. |
+| 2 | [**Footprinting & Scanning**](../02-Footprinting-and-Scanning/) | Footprinting & Scanning tasks, exploring a variety of tools for target reconnaissance. |
+| 3 | [**Password Cracking**](../03-Password-Cracking/) | PDF password cracking, using different penetration tools.|
+| 4 | [**Black-Box Penetration Testing**](../04-Black-Box-Penetration-Testing/) | Multi-step Black-Box Penetration Testing, conducted on Mediroza General Hospital.|
+
+
+## Results
+
+Results & Achievements from the projects and the program.<br>[**Results & Achievement Page**](./Results-and-Certificate/README.md)
 
 ---
 
