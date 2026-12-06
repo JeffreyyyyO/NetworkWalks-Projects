@@ -11,9 +11,9 @@
 Results & Achievements from the program.
 | Assessment | Result | Document |
 | :---: | :--- | :--- |
-| Week 1 | Complete | ![](./week-1-project-result.png)
-| Week 2 | Complete | ![](./week-2-project-result.png)
-| Week 3 | Complete | ![](./week-3-project-result.png)
-| Week 4 | Complete | ![](./week-4-project-result.png)
-| Final<br>Exam | Passed | ![](./final-exam-result.png)
-| Full<br>Program | Complete | ![](./NetworkWalks-certificate.png)
+| Week 1 | Complete | ![](./week-1-project-result.png) |
+| Week 2 | Complete | ![](./week-2-project-result.png) |
+| Week 3 | Complete | ![](./week-3-project-result.png) |
+| Week 4 | Complete | ![](./week-4-project-result.png) |
+| Final<br>Exam | Passed | ![](./final-exam-result.png) |
+| Full<br>Program | Complete | ![](./NetworkWalks-certificate.png) |
